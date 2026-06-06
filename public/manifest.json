@@ -1,0 +1,25 @@
+{
+  "name": "Cafe de Provence",
+  "short_name": "Provence Cafe",
+  "description": "Premium food delivery and takeaway service in London, UK.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FDFBF7",
+  "theme_color": "#5A5A40",
+  "id": "/",
+  "icons": [
+    {
+      "src": "/src/assets/images/app_icon_pwa_1780642690778.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/src/assets/images/app_icon_pwa_1780642690778.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

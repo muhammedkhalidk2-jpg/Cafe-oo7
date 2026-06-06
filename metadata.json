@@ -1,0 +1,6 @@
+{
+  "name": "Cafe de Provence",
+  "description": "A premium, modern digital menu and ordering showcase for Cafe de Provence in the United Kingdom. Featuring gourmet burgers, wraps, snacks, combo deals, and interactive WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
